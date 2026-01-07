@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Rock Paper Scissors</h1>
+
+    <!-- Start Screen -->
+    <div id="startScreen">
+        <button onclick="startGame()">Start Game</button>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="gameScreen" class="hidden">
+
+        <div class="choices">
+            <img src="https://rock-paper-scissors-lilac-alpha.vercel.app/static/media/rock.png"
+                 onclick="playGame('rock')">
+
+            <img src="https://rock-paper-scissors-lilac-alpha.vercel.app/static/media/paper.png"
+                 onclick="playGame('paper')">
+
+            <img src="https://i.pinimg.com/474x/67/eb/fd/67ebfd32e898b4ec3ae4e59ae33832c8.jpg"
+                 onclick="playGame('scissors')">
+        </div>
+        <div class="score">
+            <p>You: <span id="userScore">0</span></p>
+            <p>Computer: <span id="compScore">0</span></p>
+        </div>
+
+        <p id="result">Make your move</p>
+    </div>
+
+    <!-- Confetti Container -->
+    <div id="confetti"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
